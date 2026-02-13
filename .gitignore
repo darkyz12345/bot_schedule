@@ -11,3 +11,4 @@ venv/
 .vscode/
 *.log
 alembic/versions/*.pyc
+tmp.py
