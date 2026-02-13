@@ -1,0 +1,13 @@
+.env
+__pycashe__/
+_pycashe_/
+*.pyc
+*.pyo
+*.db
+*.sqlite3
+venv/
+.venv/
+.idea/
+.vscode/
+*.log
+alembic/versions/*.pyc
